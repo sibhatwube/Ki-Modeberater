@@ -30,6 +30,7 @@ def download_as_mp3(url: str, output_dir: str, quality: str) -> str:
         "noplaylist": True,
         "quiet": True,
         "no_warnings": True,
+        "extractor_args": {"youtube": {"player_client": ["android", "ios", "web"]}},
     }
     with yt_dlp.YoutubeDL(ydl_opts) as ydl:
         info = ydl.extract_info(url, download=True)
