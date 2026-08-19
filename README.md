@@ -38,6 +38,25 @@
 
 ---
 
+## 🎵 Bonus Tool: YouTube zu MP3 Konverter
+
+`youtube_mp3_converter.py` ist ein eigenständiges Streamlit-Tool, mit dem sich Audio aus
+YouTube-Videos als MP3-Datei extrahieren lässt (basiert auf `yt-dlp` + `ffmpeg`).
+
+```bash
+pip install -r requirements.txt
+# ffmpeg muss zusätzlich installiert sein, z.B.:
+#   Ubuntu/Debian: sudo apt install ffmpeg
+#   macOS (Homebrew): brew install ffmpeg
+
+streamlit run youtube_mp3_converter.py
+```
+
+Einfach die YouTube-URL einfügen, gewünschte MP3-Qualität wählen und herunterladen.
+Bitte nur Videos konvertieren, für die du die entsprechenden Rechte hast.
+
+---
+
 ## 🚀 Getting Started
 
 ### 1. Clone the Repository
